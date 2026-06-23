@@ -68,4 +68,7 @@ python app.py
 ```
 http://127.0.0.1:5000
 ```
+####AUTHORS###
+NIKHITHA APPANA
+NUTHAKKI BHARGAVI
 
